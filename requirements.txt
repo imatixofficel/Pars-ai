@@ -1,0 +1,8 @@
+starlette
+uvicorn
+itsdangerous
+python-multipart
+requests
+cryptography
+pypdf
+python-docx

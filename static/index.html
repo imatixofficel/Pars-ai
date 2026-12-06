@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pars AI</title><link rel="icon" href="/static/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head><body>
+<div id="splash"><div id="mark"></div><h1>به نام خداوند جان و خرد</h1><b>Pars AI</b></div>
+
+
+<main id="app" hidden>
+  <aside id="side">
+    <div class="brand"><img src="/static/logo.svg" alt=""><b>Pars AI</b></div>
+    <button class="nav new">＋ <span data-t="new"></span></button>
+    <button class="nav" data-tool="">💬 <span data-t="chat"></span></button>
+    <button class="nav" data-tool="site">🌐 <span data-t="site"></span></button>
+    <button class="nav" data-tool="android">📱 <span data-t="android"></span></button>
+    <button class="nav" data-tool="code">💻 <span data-t="code"></span></button>
+    <button class="nav" data-tool="prompt">✨ <span data-t="prompt"></span></button>
+    <button class="nav" data-tool="translate">🔤 <span data-t="translate"></span></button>
+    <button class="nav" id="openKeys">🔑 <span data-t="keys"></span></button>
+    <div class="grow"></div>
+    <div class="row"><select class="lang"></select><button class="pill theme">◐</button></div>
+  </aside>
+  <section id="center">
+    <header><button class="pill mob" data-open="side">☰</button><select id="provider"></select><select id="model"></select><button class="pill mob" data-open="hist">🕘</button></header>
+    <div id="msgs"></div>
+    <div id="welcome"><img src="/static/logo.svg" alt=""><h2 id="hello"></h2><p data-t="how"></p>
+      <div class="cards">
+        <button data-tool="site"><i>🌐</i><b data-t="site"></b><span data-t="siteD"></span></button>
+        <button data-tool="android"><i>📱</i><b data-t="android"></b><span data-t="androidD"></span></button>
+        <button data-tool="code"><i>💻</i><b data-t="code"></b><span data-t="codeD"></span></button>
+      </div></div>
+    <form id="composer"><div id="chips"></div>
+      <textarea id="text" rows="2" dir="auto"></textarea>
+      <div class="row"><button type="button" class="pill" id="attach">📎 <span data-t="attach"></span></button><input type="file" id="file" hidden accept=".pdf,.docx,.txt,.md,.py,.js,.html,.css,.json,.csv"><span class="grow"></span><button class="send" aria-label="send">↑</button></div>
+    </form>
+  </section>
+  <aside id="hist"><h3 data-t="history"></h3><input id="search"><div id="list"></div><button class="primary new" data-t="new"></button></aside>
+</main>
+
+<dialog id="keys"><h3 data-t="keys"></h3><p data-t="keysD"></p><div id="keyrows"></div><button class="primary" data-close data-t="close"></button></dialog>
+<dialog id="apk"><h3 data-t="android"></h3>
+  <label><span data-t="appName"></span><input id="apkName" value="Pars App" maxlength="40" dir="auto"></label>
+  <div class="col"><button class="primary" id="zipGh" data-t="zipGh"></button><small data-t="ghHint"></small>
+    <button class="primary" id="buildNow" data-t="buildNow"></button><small id="buildNA" data-t="buildNA" hidden></small>
+    <button class="pill" id="toUsb" data-t="usb"></button></div>
+  <p id="apkMsg" class="msgline"></p><button class="pill" data-close data-t="close"></button></dialog>
+<dialog id="usbd"><h3 data-t="usb"></h3><small data-t="usbHint"></small>
+  <label><span data-t="pickApk"></span><input type="file" id="apkFile" accept=".apk"></label>
+  <button class="primary" id="webusb" data-t="usbWeb"></button>
+  <details><summary data-t="usbBridge"></summary><div class="col"><small data-t="bridgeHint"></small>
+    <input id="bridgeToken" placeholder="token" dir="ltr" autocomplete="off"><button class="primary" id="viaBridge" data-t="usbBridge"></button></div></details>
+  <pre id="usbLog" class="log" dir="auto"></pre><button class="pill" data-close data-t="close"></button></dialog>
+<dialog id="preview"><div class="row"><b data-t="preview"></b><span class="grow"></span><button class="pill" id="download">⬇ HTML</button><button class="pill" data-close>✕</button></div><iframe sandbox="allow-scripts"></iframe></dialog>
+<script src="/static/i18n.js"></script><script src="/static/app.js"></script>
+</body></html>
